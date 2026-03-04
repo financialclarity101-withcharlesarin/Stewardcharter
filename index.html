@@ -3,76 +3,223 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Digital Landlord Playbook | AGEx</title>
+    <title>AGEx | The Steward's Charter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #ffffff; color: #1a1a1a; margin: 0; padding: 0; }
-        /* AGEx Emerald Green Header */
-        .header { background-color: #006B3D; padding: 20px; text-align: center; border-bottom: 4px solid #D4AF37; }
-        /* AGEx Gold Logo Text */
-        .header h1 { color: #D4AF37; margin: 0; font-size: 28px; font-weight: 800; text-transform: uppercase; letter-spacing: 2px; }
-        .container { max-width: 700px; margin: 50px auto; padding: 30px; }
-        .headline { color: #D4AF37; font-size: 40px; font-weight: 900; margin-bottom: 15px; text-align: center; line-height: 1.1; }
-        .sub-headline { font-size: 22px; font-weight: 700; color: #000000; margin-bottom: 30px; text-align: center; }
-        .content { font-size: 18px; line-height: 1.6; margin-bottom: 40px; }
-        .content ul { margin-top: 15px; margin-bottom: 25px; }
-        .content li { margin-bottom: 10px; font-weight: bold; }
-        /* The Trap (Form) */
-        .form-box { background-color: #f9f9f9; padding: 30px; border-radius: 8px; border: 1px solid #e0e0e0; border-top: 5px solid #006B3D; }
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; font-weight: 700; margin-bottom: 8px; color: #333; }
-        .form-group input[type="text"], .form-group input[type="email"] { width: 100%; padding: 15px; border: 1px solid #ccc; border-radius: 4px; font-size: 16px; box-sizing: border-box; }
-        /* AGEx Sovereign Button */
-        .submit-btn { background-color: #006B3D; color: #D4AF37; border: none; padding: 18px 30px; font-size: 20px; font-weight: 900; cursor: pointer; width: 100%; border-radius: 4px; text-transform: uppercase; letter-spacing: 1px; transition: background-color 0.3s; }
-        .submit-btn:hover { background-color: #004d2b; }
-        .footer { margin-top: 40px; font-size: 14px; color: #888; text-align: center; }
+        /* AGEx Brand Variables */
+        :root {
+            --agex-green: #0a3822; /* Deep Executive Green */
+            --agex-gold: #c5a059;  /* Authority Gold */
+            --bg-stark: #fcfcfc;   /* Stark White Background */
+            --text-dark: #1a1a1a;  /* Charcoal Text for readability */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-stark);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--agex-green);
+        }
+
+        /* Header / Logo Area */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--bg-stark);
+            border-bottom: 3px solid var(--agex-gold);
+        }
+
+        .logo-placeholder {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--agex-green);
+            letter-spacing: 2px;
+        }
+
+        .logo-accent {
+            color: var(--agex-gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 60px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #4a4a4a;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+
+        /* The Three Doors (Segmentation) */
+        .doors-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+            padding: 0 20px 80px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .door-card {
+            background: #ffffff;
+            border: 1px solid #eaeaea;
+            border-top: 5px solid var(--agex-green);
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 350px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .door-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(10, 56, 34, 0.15);
+            border-top: 5px solid var(--agex-gold);
+        }
+
+        .door-header {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--agex-gold);
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .door-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            line-height: 1.3;
+        }
+
+        .door-card p {
+            font-size: 1rem;
+            color: #555;
+            margin-bottom: 30px;
+            flex-grow: 1;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            background-color: var(--agex-green);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            border: 2px solid var(--agex-green);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--agex-gold);
+            border-color: var(--agex-gold);
+            color: var(--agex-green);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--agex-green);
+            color: #ffffff;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .hero p {
+                font-size: 1.1rem;
+            }
+            .doors-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
     </style>
 </head>
 <body>
 
-    <div class="header">
-        <h1>Arin's Global Exchange</h1>
-    </div>
+    <header>
+        <div class="logo-placeholder">AG<span class="logo-accent">Ex</span></div>
+    </header>
 
-    <div class="container">
-        <h2 class="headline">STOP RENTING YOUR TIME.<br>START OWNING YOUR INCOME.</h2>
-        <p class="sub-headline">The Official AGEx Blueprint to Transition from Overworked Operator to Sovereign Digital Landlord.</p>
+    <section class="hero">
+        <h1>A True Steward Controls The Outcome.</h1>
+        <p>Wealth is not what you spend; it is what you protect, what you sustain, and what you build. Arin's Global Exchange and Custodian Life Assurance demand a higher standard of financial execution. <br><br><strong>Choose your mandate below.</strong></p>
+    </section>
+
+    <section class="doors-container">
         
-        <div class="content">
-            <p>If your income is directly tied to your physical presence—your hands, your voice, your driving, or your daily management—you are trapped. You do not own a business; you own a high-stress job.</p>
-            <p><strong>The Digital Landlord Playbook</strong> is the exact architecture used to decouple time from income. It teaches you how to extract the expertise in your head, package it into a premium digital asset, and build an automated system that collects capital while you sleep.</p>
-            <p>Inside this blueprint, you will master:</p>
-            <ul>
-                <li>The Identity Shift: Breaking the "employee hustle" conditioning.</li>
-                <li>Asset Extraction: Finding the hidden real estate in your current routine.</li>
-                <li>Zero-Cost Automation: The exact tech stack to build a global storefront.</li>
-            </ul>
-            <p><em>The Playbook is currently in final executive review. Enter your details below to secure your priority access before it goes live to the public.</em></p>
+        <div class="door-card">
+            <div>
+                <div class="door-header">Door 1: The Protector</div>
+                <h2>I Need to Secure My Bloodline.</h2>
+                <p>For the primary earner and the executive. If you do not wake up tomorrow, your family must inherit an empire, not an emergency. Learn how to legally guarantee your family's financial dignity.</p>
+            </div>
+            <a href="protection.html" class="btn">Enter The Steward's Charter</a>
         </div>
 
-        <div class="form-box">
-            <form action="YOUR_FORMSPREE_LINK_HERE" method="POST">
-                <div class="form-group">
-                    <label for="name">First Name</label>
-                    <input type="text" id="name" name="name" required placeholder="Enter your first name">
-                </div>
-                <div class="form-group">
-                    <label for="email">Best Email Address</label>
-                    <input type="email" id="email" name="email" required placeholder="Enter your best email">
-                </div>
-                <div class="form-group">
-                    <label for="bottleneck">What is the #1 biggest bottleneck holding back your income right now?</label>
-                    <input type="text" id="bottleneck" name="bottleneck" required placeholder="Type your answer here">
-                </div>
-                <input type="hidden" name="_next" value="https://www.facebook.com/groups/your_ylc_group_link">
-                
-                <button type="submit" class="submit-btn">Secure My Blueprint</button>
-            </form>
+        <div class="door-card">
+            <div>
+                <div class="door-header">Door 2: The Elder</div>
+                <h2>I Need to Secure My Peace.</h2>
+                <p>A True Steward does not outlive their wealth. For retiring professionals who refuse to become a financial burden on their children. Lock in a guaranteed income that pays you until the last day.</p>
+            </div>
+            <a href="annuity.html" class="btn">Explore Institutional Annuity</a>
         </div>
 
-        <div class="footer">
-            <p>&copy; 2026 Arin's Global Exchange (AGEx). All Rights Reserved.</p>
+        <div class="door-card">
+            <div>
+                <div class="door-header">Door 3: The Builder</div>
+                <h2>I Need to Build An Empire.</h2>
+                <p>Stop participating in someone else's economy. Partner with Arin's Global Exchange to build a high-revenue financial agency. We develop Digital Landlords and institutional leaders.</p>
+            </div>
+            <a href="recruit.html" class="btn">Apply For The Initiative</a>
         </div>
-    </div>
+
+    </section>
+
+    <footer>
+        &copy; 2026 Arin's Global Exchange (AGEx). Facilitated by Charles Inyam Arin.
+    </footer>
 
 </body>
 </html>
+
